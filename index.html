@@ -35,16 +35,7 @@ nav a,.box a.tel{margin:0;padding:0;background:none;color:inherit}
 .box a.tel{text-decoration:underline}
 a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 :root:root:root{color-scheme:dark;--bg:#0e1014;--card:#171a21;--ink:#f1f2f4;--mute:#b3b8c4;--line:#2e333f;--acc:#ffb224;--on:#14100a}
-html{background:var(--bg)}
-body{
-  background:
-    linear-gradient(
-      rgba(0,0,0,0.40),
-      rgba(0,0,0,0.70)
-    ),
-    url("website-bg.webp") center 25% / cover fixed no-repeat;
-  min-height:100vh;
-}
+
 body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 0,rgba(255,178,36,.16),transparent 60%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='220'%3E%3Cg stroke='%23ffffff' stroke-opacity='.07' stroke-width='3' fill='none'%3E%3Cpath d='M30 20v180M90 20v180M150 20v180M210 20v180'/%3E%3C/g%3E%3Cg fill='%23ffffff' fill-opacity='.09'%3E%3Crect x='18' y='60' width='24' height='14' rx='3'/%3E%3Crect x='78' y='130' width='24' height='14' rx='3'/%3E%3Crect x='138' y='90' width='24' height='14' rx='3'/%3E%3Crect x='198' y='160' width='24' height='14' rx='3'/%3E%3C/g%3E%3C/svg%3E")}
 .brand::after{content:"";display:block;height:28px;max-width:320px;margin-top:10px;background:linear-gradient(90deg,#43c76b 60%,#ffb224 60% 85%,#ef5350 85%);-webkit-mask:repeating-linear-gradient(90deg,#000 0 6px,transparent 6px 10px);mask:repeating-linear-gradient(90deg,#000 0 6px,transparent 6px 10px)}
 .card .thumb{display:grid;place-items:center;position:relative;aspect-ratio:16/9;margin:0;padding:0;overflow:hidden;background:linear-gradient(135deg,#3a2c0c,#171a21);border-radius:6px}
